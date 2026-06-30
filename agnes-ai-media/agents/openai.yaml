@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agnes AI Media"
+  short_description: "Generate images and videos with Agnes AI"
+  default_prompt: "Use $agnes-ai-media to create an image or video with Agnes AI."

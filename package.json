@@ -1,0 +1,32 @@
+{
+  "name": "agnes-ai-skill",
+  "version": "1.0.0",
+  "description": "Codex skill for Agnes AI image and video generation workflows.",
+  "bin": {
+    "agnes-ai-skill": "bin/install.js"
+  },
+  "files": [
+    "agnes-ai-media",
+    "bin",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codex",
+    "skill",
+    "agnes-ai",
+    "image-generation",
+    "video-generation",
+    "ai-media"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Selenium39/agnes-ai-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Selenium39/agnes-ai-skill/issues"
+  },
+  "homepage": "https://github.com/Selenium39/agnes-ai-skill#readme",
+  "license": "MIT"
+}
